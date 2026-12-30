@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://transmuterdart.github.io/rust-cheat-esp-highlight-players-loot-and-res/sitemap.xml
